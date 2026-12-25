@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@apollo/client": "^4.3.12",
-    "@apollo/server": "^5.5.4",
+    "@apollo/server": "^6.0.1",
     "@as-integrations/next": "^4.1.0",
     "graphql": "^16.15.0",
     "graphql-upload-nextjs": "file:../..",
